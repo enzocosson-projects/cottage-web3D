@@ -1,0 +1,61 @@
+@import url(https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic);
+
+@font-face {
+  font-family: "Gilmer";
+  src: url("/fonts/Gilmer-Font/Gilmer Heavy.otf") format("opentype");
+  font-weight: 900;
+}
+@font-face {
+  font-family: "Gilmer";
+  src: url("/fonts/Gilmer-Font/Gilmer Bold.otf") format("opentype");
+  font-weight: 800;
+}
+@font-face {
+  font-family: "Gilmer";
+  src: url("/fonts/Gilmer-Font/Gilmer Medium.otf") format("opentype");
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Gilmer";
+  src: url("/fonts/Gilmer-Font/Gilmer Regular.otf") format("opentype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Gilmer";
+  src: url("/fonts/Gilmer-Font/Gilmer Light.otf") format("opentype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "GROBOLD";
+  src: url("/fonts/Grobold/GROBOLD.ttf") format("truetype");
+  font-weight: bold;
+}
+:root {
+  --white: #f7f7f7;
+  --off-white: #ebebeb;
+  --shadow-white: #bdbdbd;
+  --black: #363636;
+  --dark-blue: #00a8a8;
+  --blue: #00c6c6;
+  --shadow-blue: #78dcdc;
+  --font: "Gilmer", sans-serif;
+}
+
+* {
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+  position: relative;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font);
+}
+.dg.ac {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 0 !important;
+  z-index: 999999999 !important;
+}
